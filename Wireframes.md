@@ -37,6 +37,10 @@
 ### Full View -- Same as modal
 ![image](https://github.com/Somorovd/appacademy-super-treats-capstone/assets/18534469/ef7bb392-8fb6-4087-8811-21a12d9f5205)
 
+### Add to order
+![image](https://github.com/Somorovd/appacademy-super-treats-capstone/assets/18534469/7c19eba1-8b6a-4d77-ab20-299031d78e30)
+
+
 
 
 
