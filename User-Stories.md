@@ -38,22 +38,30 @@
     * I can log out of my account and be redirected to the splash page. 
       * So that I can easily log out to keep my information secure.
 
-### Businesses
+## Businesses
+
+### Creating a Business
 
 * As a logged in user, I want to register my business and start sales.
   * While on any page of the site:
     * I can access the "Add your business" link on the sidebar and be redirected to the new business form.
       * So that I can expand my business.
 
+### Updating a Business
+
 * As a logged in business owner, I want to update the information about my business.
   * While on my business page:
     * I can press the edit business button and be redirected to a pre-populated edit business form.
       * So that I can stay up to date with the latest details.
 
+### Deleting a Business
+
 * As a logged in business owner, I want to remove my business from the SuperTreats site.
   * While on my business page:
     * I can press the delete button and confirm my decision.
       * So that I can cut my losses if business is not profitable.
+
+### Viewing Businesses
 
 * As an authorized or unauthorized user, I can browse businesses that are offering food.
   * While on the main browsing page:
@@ -62,3 +70,4 @@
   * After typing in the search bar:
     * Only businesses whose name matches or that have food matching the typed string will be displayed.
       * So that I only see the businesses that interest me
+
