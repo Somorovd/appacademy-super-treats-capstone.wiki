@@ -43,7 +43,7 @@ SuperTreats is an e-commerce site that allows users to browse local food options
 
 # Bonus Features
 
-# 6. AWS Implementation
+## 6. AWS Implementation
 
 * Images for businesses and menu items can be uploaded as files with an approved file extension.
 
