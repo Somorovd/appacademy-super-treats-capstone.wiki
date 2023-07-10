@@ -1,11 +1,31 @@
 # Splash Page
-### Main View
+### Main View - Pre Login
 ![image](https://github.com/Somorovd/appacademy-super-treats-capstone/assets/18534469/31b7f897-9b0f-45c1-ab82-c8c7583867a4)
+
+### Main View - Post Login
+![image](https://github.com/Somorovd/appacademy-super-treats-capstone/assets/18534469/1327423a-597e-46ac-9fcd-0c8bac878d00)
 
 ### Sidebar
 ![image](https://github.com/Somorovd/appacademy-super-treats-capstone/assets/18534469/1400066d-c67c-448c-ae26-81f8bd00f797)
 
-#Login 
-![image](https://github.com/Somorovd/appacademy-super-treats-capstone/assets/18534469/78aff7bd-999e-45cd-9941-925857de8977)
+# User Auth
+
+###Login 
+![image](https://github.com/Somorovd/appacademy-super-treats-capstone/assets/18534469/72c10e51-2563-4b15-806c-21cd66d684d6)
+
+### Signup - Multistage form
+
+# Browsing
+
+### Main Page Top
+![image](https://github.com/Somorovd/appacademy-super-treats-capstone/assets/18534469/560b5807-8cb5-4e03-ac15-0e69181f2fb6)
+
+### Main Page Bottom 
+![image](https://github.com/Somorovd/appacademy-super-treats-capstone/assets/18534469/2c9b7662-af86-4c09-9f1a-30459e7ee6d1)
+
+### Business Page - Category / Item Browsing
+![image](https://github.com/Somorovd/appacademy-super-treats-capstone/assets/18534469/ce240aa8-234c-4577-8d27-23251ef93fa1)
+
+
 
 
