@@ -14,6 +14,15 @@
 ![image](https://github.com/Somorovd/appacademy-super-treats-capstone/assets/18534469/72c10e51-2563-4b15-806c-21cd66d684d6)
 
 ### Signup - Multistage form
+![image](https://github.com/Somorovd/appacademy-super-treats-capstone/assets/18534469/d8c4c684-08bd-4545-9ca9-96f1467cee8d)
+![image](https://github.com/Somorovd/appacademy-super-treats-capstone/assets/18534469/0ed6ab89-c9d8-44e2-b03a-9b619a648e29)
+![image](https://github.com/Somorovd/appacademy-super-treats-capstone/assets/18534469/c0c23b9a-27a4-4a2c-bfef-2865f6f24396)
+![image](https://github.com/Somorovd/appacademy-super-treats-capstone/assets/18534469/ad93cd28-5b9e-447c-8022-49e386d4c0ae)
+![image](https://github.com/Somorovd/appacademy-super-treats-capstone/assets/18534469/28144362-6829-46b5-a41d-29d5d7d89736)
+![image](https://github.com/Somorovd/appacademy-super-treats-capstone/assets/18534469/3960cef2-a7d2-409e-bcf4-0eecdd7ca7ea)
+
+### Back Button Modal
+![image](https://github.com/Somorovd/appacademy-super-treats-capstone/assets/18534469/cbd9076e-45ee-44ac-a016-831afb14a9e8)
 
 ### Logged in Sidebar
 ![image](https://github.com/Somorovd/appacademy-super-treats-capstone/assets/18534469/0ef56074-6a2c-4ba7-8b77-dbe802ab8c28)
