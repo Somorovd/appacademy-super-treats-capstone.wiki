@@ -40,21 +40,21 @@
 
 ## Businesses
 
-### Creating a Business
+### Creating Businesses
 
 * As a logged in user, I want to register my business and start sales.
   * While on any page of the site:
     * I can access the "Add your business" link on the sidebar and be redirected to the new business form.
       * So that I can expand my business.
 
-### Updating a Business
+### Updating Businesses
 
 * As a logged in business owner, I want to update the information about my business.
   * While on my business page:
     * I can press the edit business button and be redirected to a pre-populated edit business form.
       * So that I can stay up to date with the latest details.
 
-### Deleting a Business
+### Deleting Businesses
 
 * As a logged in business owner, I want to remove my business from the SuperTreats site.
   * While on my business page:
@@ -71,3 +71,32 @@
     * Only businesses whose name matches or that have food matching the typed string will be displayed.
       * So that I only see the businesses that interest me
 
+## Items
+
+### Creating Items
+
+* As a logged in business owner, I can add items to my menu.
+  * While on my business details page, items tab:
+    * I can add new items that my business offers.
+      * To provide a wider selection that will interest new customers.
+
+### Updating Items
+
+* As a logged in business owner, I can edit items in my menu.
+  * While on my business details page, items tab:
+    * I can update items that my business offers.
+      * To keep customers up to date on our menu.
+
+### Deleting Items
+
+* As a logged in business owner, I can remove items from my menu.
+  * While on my business details page, items tab:
+    * I can delete items that my business offers.
+      * To remove items that are no longer available or unpopular.
+
+### Viewing Items
+
+* As an authorized or unauthorized user, I can see what items a business is offering.
+  * After clicking on the business on the main browsing page:
+    * I can see a list of all items that a business has to offer.
+      * So that I can better explore my options and find new things.
