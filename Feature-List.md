@@ -12,14 +12,37 @@ SuperTreats is an e-commerce site that allows users to browse local food options
 
 ## 2. Businesses
 
-* Users can register their businesses for other people to order from
-* Business information can be updated
-* Businesses can be removed from the site
+* Users can register their businesses for other people to order from.
+* Business information can be updated.
+* Businesses can be removed from the site.
 
-## 4. Carts
+## 3. Items and Categories
+
+* Business owners can create item categories for organization.
+* Business owners can update and delete categories.
+* Business owners can add items to their menu and sort them under existing categories.
+* Business owners can update and delete items.
+* Users will be able to see all categories and items offered by a business. 
+
+## 4. Carts and Orders
 
 * Users can browse businesses and their selections of food items to add their cart.
 * Adding items from different businesses will create separate carts for different orders.
 * Users can change the quantity of items in their cart or remove them entirely.
+* Users can submit an order once they are satisfied with the content of their cart.
+* Users can see a history of their past orders. 
 
-1. 123123
+## 5. Hosting on Render
+
+# Future Features
+
+## 6. Upvotes or downvotes
+
+* Users can write, edit, delete reviews on food they ordered.
+
+## 7. Search and Filter
+
+* Users can search for specific businesses they want to see
+* Users can filter businesses based on cuisine, menu items, price, location, etc.
+
+
