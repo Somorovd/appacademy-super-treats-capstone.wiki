@@ -15,6 +15,9 @@
 
 ### Signup - Multistage form
 
+### Logged in Sidebar
+![image](https://github.com/Somorovd/appacademy-super-treats-capstone/assets/18534469/0ef56074-6a2c-4ba7-8b77-dbe802ab8c28)
+
 # Browsing
 
 ### Main Page Top
@@ -34,12 +37,22 @@
 ### Quick View
 ![image](https://github.com/Somorovd/appacademy-super-treats-capstone/assets/18534469/3c40d61d-eb78-46d0-ba57-3d72e77a44a9)
 
-### Full View -- Same as modal
+### Full View - Modal Content for Quick View
 ![image](https://github.com/Somorovd/appacademy-super-treats-capstone/assets/18534469/ef7bb392-8fb6-4087-8811-21a12d9f5205)
 
 ### Add to order
 ![image](https://github.com/Somorovd/appacademy-super-treats-capstone/assets/18534469/7c19eba1-8b6a-4d77-ab20-299031d78e30)
 
+# Carts
+
+### Cart Dropdown
+![image](https://github.com/Somorovd/appacademy-super-treats-capstone/assets/18534469/e68b4ad6-e3bb-4a39-a6ba-a0379a2b2f4c)
+
+### Cart Sidebar
+![image](https://github.com/Somorovd/appacademy-super-treats-capstone/assets/18534469/0a443e67-eed2-4b78-8ba3-e689ca459e03)
+
+### Cart Menu
+![image](https://github.com/Somorovd/appacademy-super-treats-capstone/assets/18534469/cb8c65ce-bbff-472d-a588-6564682a6f2a)
 
 
 
