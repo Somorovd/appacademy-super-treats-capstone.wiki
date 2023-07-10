@@ -71,6 +71,36 @@
     * Only businesses whose name matches or that have food matching the typed string will be displayed.
       * So that I only see the businesses that interest me
 
+## Categories
+
+### Creating Categories
+
+* As a logged in business owner, I can add categories to my menu.
+  * While on my business details page, categories tab:
+    * I can add new categories of food that my business offers.
+      * To keep my menus organized and help users find what they are looking for.
+
+### Updating Categories
+
+* As a logged in business owner, I can edit categories in my menu.
+  * While on my business details page, categories tab:
+    * I can update categories that my business offers.
+      * To keep customers up to date on our menu.
+
+### Deleting Categories
+
+* As a logged in business owner, I can remove categories from my menu.
+  * While on my business details page, categories tab:
+    * I can delete categories that my business offers.
+      * To remove categories that are no longer available or unpopular.
+
+### Viewing Categories
+
+* As an authorized or unauthorized user, I can see what items a business is offering.
+  * After clicking on the business on the main browsing page:
+    * I can see a list of all items that a business has to offer.
+      * So that I can better explore my options and find new things.
+
 ## Items
 
 ### Creating Items
