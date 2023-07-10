@@ -26,6 +26,19 @@
 ### Business Page - Category / Item Browsing
 ![image](https://github.com/Somorovd/appacademy-super-treats-capstone/assets/18534469/ce240aa8-234c-4577-8d27-23251ef93fa1)
 
+# Items
+
+### Hover
+![image](https://github.com/Somorovd/appacademy-super-treats-capstone/assets/18534469/028a6419-e611-4eb7-b126-6bddab219107)
+
+### Quick View
+![image](https://github.com/Somorovd/appacademy-super-treats-capstone/assets/18534469/3c40d61d-eb78-46d0-ba57-3d72e77a44a9)
+
+### Full View -- Same as modal
+![image](https://github.com/Somorovd/appacademy-super-treats-capstone/assets/18534469/ef7bb392-8fb6-4087-8811-21a12d9f5205)
+
+
+
 
 
 
