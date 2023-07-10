@@ -1,0 +1,25 @@
+# MVP Feature List
+
+SuperTreats is an e-commerce site that allows users to browse local food options and place orders for quick delivery. Businesses can register their locations and menus to build a new source of revenue from online orders. 
+
+## 1. New account creation, log in, log out, and guest/demo login
+
+* Users can sign up, log in, and log out.
+* Users can use a demo login to try the site.
+* Users can browse and update their cart, but not place orders while not logged in.
+* Logged in users are returned to the splash page and asked to enter an address before browsing.
+* Logged out users are directed to a splash page asking them to login again or enter an address.
+
+## 2. Businesses
+
+* Users can register their businesses for other people to order from
+* Business information can be updated
+* Businesses can be removed from the site
+
+## 4. Carts
+
+* Users can browse businesses and their selections of food items to add their cart.
+* Adding items from different businesses will create separate carts for different orders.
+* Users can change the quantity of items in their cart or remove them entirely.
+
+1. 123123
