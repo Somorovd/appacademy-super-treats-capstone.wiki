@@ -38,6 +38,73 @@
     * I can log out of my account and be redirected to the splash page. 
       * So that I can easily log out to keep my information secure.
 
+## Cart
+
+### Creating Carts
+
+* As an authorized or unauthorized user, I can create carts.
+  * When I click on an add to cart icon on an item when I have no cart:
+    * A new cart will be created containing the item I added to it.
+      * So that I can see what I have selected and save my choices for the future.
+  * When I click on an add to cart icon on an item when I have a cart from a different business:
+    * A new cart will be created containing the item I added to it, separate from my other carts.
+      * So that I can keep my orders organized for myself and whoever will pickup my orders.
+    
+### Updating Carts
+
+* As an authorized or unauthorized user, I can edit my carts.
+  * While viewing my cart:
+    * I can update item quantities or remove items.
+      * So that changing my mind is simple and straightforward.
+
+### Deleting Carts
+
+* As an authorized or unauthorized user, I can delete my carts.
+  * While viewing my cart:
+    * I can clear the whole cart and delete it.
+      * So that I can remove carts for businesses I am no longer interested in ordering from.
+
+### Viewing Carts
+
+* As an authorized or unauthorized user, I can view my different carts and their contents.
+  * From any page I can click the cart icon:
+    * To view the carts sidebar that displays my carts and items.
+      * To easily keep track of what I am preparing to order.
+* As an unauthorized or unregistered user who logs in, I can view the carts I prepared before logging in.
+  * After logging in: 
+    * The carts icon still shows the carts I had before logging in.
+      * So that I do not need to start over before placing my order.
+
+## Items
+
+### Creating Items
+
+* As a logged in business owner, I can add items to my menu.
+  * While on my business details page, items tab:
+    * I can add new items that my business offers.
+      * To provide a wider selection that will interest new customers.
+
+### Updating Items
+
+* As a logged in business owner, I can edit items in my menu.
+  * While on my business details page, items tab:
+    * I can update items that my business offers.
+      * To keep customers up to date on our menu.
+
+### Deleting Items
+
+* As a logged in business owner, I can remove items from my menu.
+  * While on my business details page, items tab:
+    * I can delete items that my business offers.
+      * To remove items that are no longer available or unpopular.
+
+### Viewing Items
+
+* As an authorized or unauthorized user, I can see what items a business is offering.
+  * After clicking on the business on the main browsing page:
+    * I can see a list of all items that a business has to offer.
+      * So that I can better explore my options and find new things. 
+
 ## Businesses
 
 ### Creating Businesses
@@ -100,70 +167,3 @@
   * After clicking on the business on the main browsing page:
     * I can see a list of all items that a business has to offer.
       * So that I can better explore my options and find new things.
-
-## Items
-
-### Creating Items
-
-* As a logged in business owner, I can add items to my menu.
-  * While on my business details page, items tab:
-    * I can add new items that my business offers.
-      * To provide a wider selection that will interest new customers.
-
-### Updating Items
-
-* As a logged in business owner, I can edit items in my menu.
-  * While on my business details page, items tab:
-    * I can update items that my business offers.
-      * To keep customers up to date on our menu.
-
-### Deleting Items
-
-* As a logged in business owner, I can remove items from my menu.
-  * While on my business details page, items tab:
-    * I can delete items that my business offers.
-      * To remove items that are no longer available or unpopular.
-
-### Viewing Items
-
-* As an authorized or unauthorized user, I can see what items a business is offering.
-  * After clicking on the business on the main browsing page:
-    * I can see a list of all items that a business has to offer.
-      * So that I can better explore my options and find new things.
-
-## Cart
-
-### Creating Carts
-
-* As an authorized or unauthorized user, I can create carts.
-  * When I click on an add to cart icon on an item when I have no cart:
-    * A new cart will be created containing the item I added to it.
-      * So that I can see what I have selected and save my choices for the future.
-  * When I click on an add to cart icon on an item when I have a cart from a different business:
-    * A new cart will be created containing the item I added to it, separate from my other carts.
-      * So that I can keep my orders organized for myself and whoever will pickup my orders.
-    
-### Updating Carts
-
-* As an authorized or unauthorized user, I can edit my carts.
-  * While viewing my cart:
-    * I can update item quantities or remove items.
-      * So that changing my mind is simple and straightforward.
-
-### Deleting Carts
-
-* As an authorized or unauthorized user, I can delete my carts.
-  * While viewing my cart:
-    * I can clear the whole cart and delete it.
-      * So that I can remove carts for businesses I am no longer interested in ordering from.
-
-### Viewing Carts
-
-* As an authorized or unauthorized user, I can view my different carts and their contents.
-  * From any page I can click the cart icon:
-    * To view the carts sidebar that displays my carts and items.
-      * To easily keep track of what I am preparing to order.
-* As an unauthorized or unregistered user who logs in, I can view the carts I prepared before logging in.
-  * After logging in: 
-    * The carts icon still shows the carts I had before logging in.
-      * So that I do not need to start over before placing my order. 
