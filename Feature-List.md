@@ -55,9 +55,11 @@ With the above two CRUD complete I will move on to full CRUD for businesses, and
 
 * Images for businesses and menu items can be uploaded as files with an approved file extension.
 
-## 8. Upvotes or downvotes
+## 8. Reviews
 
-* Users can write, edit, delete reviews on food they ordered.
+* Users can upvote or downvote food they ordered in the past. 
+* Users can write, edit, delete reviews for businesses they have ordered from in the past and rate out of 5 stars.
+* Users can add or remove businesses from their favorites. 
 
 ## 9. Modifiers
 
