@@ -1,1 +1,1 @@
-Database Schema
+![image](https://github.com/Somorovd/appacademy-super-treats-capstone/assets/18534469/68c0f27e-3a8f-4047-9e42-6064df67df33)
