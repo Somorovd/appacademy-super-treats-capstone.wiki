@@ -63,7 +63,7 @@
 ### Cart Menu
 ![image](https://github.com/Somorovd/appacademy-super-treats-capstone/assets/18534469/cb8c65ce-bbff-472d-a588-6564682a6f2a)
 
-# Business
+# Business (screen-grabs from UberEats YouTube channel)
 
 ### Home
 ![image](https://github.com/Somorovd/appacademy-super-treats-capstone/assets/18534469/76cef73d-70b7-43b9-ba2c-58f8a66e8070)
