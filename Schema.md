@@ -1,1 +1,1 @@
-![image](https://github.com/Somorovd/appacademy-super-treats-capstone/assets/18534469/68c0f27e-3a8f-4047-9e42-6064df67df33)
+![image](https://github.com/Somorovd/appacademy-super-treats-capstone/assets/18534469/091ca726-200e-4919-a466-e17450f879d5)
