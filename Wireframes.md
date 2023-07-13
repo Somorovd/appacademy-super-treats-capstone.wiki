@@ -65,6 +65,10 @@
 
 # Business (screen-grabs from UberEats YouTube channel)
 
+### Create Form
+
+![image](https://github.com/Somorovd/appacademy-super-treats-capstone/assets/18534469/1839ea48-8690-42fe-a602-92fc89316779)
+
 ### Home
 ![image](https://github.com/Somorovd/appacademy-super-treats-capstone/assets/18534469/76cef73d-70b7-43b9-ba2c-58f8a66e8070)
 
