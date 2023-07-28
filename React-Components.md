@@ -3,42 +3,42 @@
 │   ├── DemoLogin
 │   ├── LoginFormPage
 │   ├── SignupFormPage
-│	│   ├── RestartSignupModal
-│	│   ├── SignupFormActions
-│	│	├── SignupFormEmail
-│	│	├── SignupFormName
-│	│	├── SignupFormPage
-│	│	├── SignupFormPassword
-│	│	└── SignupFormPhone
+│   │   ├── RestartSignupModal
+│   │   ├── SignupFormActions
+│   │	├── SignupFormEmail
+│   │	├── SignupFormName
+│   │	├── SignupFormPage
+│   │	├── SignupFormPassword
+│   │	└── SignupFormPhone
 │   └── ProtectedRoute
 ├── BusinessBrowsingPage
-│	├── BusinessCard
+│   ├── BusinessCard
 │   ├── FilterIcon
 │   └── FilterSidebar
 ├── BusinessRouter
-│	├── BusinessInfoPage
-│	├── BusinessMenu
+│   ├── BusinessInfoPage
+│   ├── BusinessMenu
 │   ├── CreateBusinessPage
-│	│   └── CreateBusinessForm
-│	├── ItemEditPage
+│   │   └── CreateBusinessForm
+│   ├── ItemEditPage
 │   ├── ItemManagementPage
-│	│   └── ItemTableRow
-│	├── UserBusinessHome
-│	└── UserBusinessManagementPage
+│   │   └── ItemTableRow
+│   ├── UserBusinessHome
+│   └── UserBusinessManagementPage
 ├── CartMenu
-│	├── AllCartsDropdown
+│   ├── AllCartsDropdown
 │   ├── AllCartsMenu
-│	├── CartCard
+│   ├── CartCard
 │   ├── CartItemCard
-│	├── CartSidebar
+│   ├── CartSidebar
 │   └── SingleCartMenu
 ├── ItemBrowsingPage
-│	├── CategorySidebar
+│   ├── CategorySidebar
 │   └── ItemCard
-│	    └── AddToCart
+│       └── AddToCart
 ├── LandingPage
 ├── Page404
 ├── PageHeader
 └── UserMenu
-	├── LoggedInUserMenu
-	└── LoggedOutUserMenu
+    ├── LoggedInUserMenu
+    └── LoggedOutUserMenu
