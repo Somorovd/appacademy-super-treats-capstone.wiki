@@ -1,4 +1,4 @@
-```json
+```javascript
 "store": {
 	"businesses": {
 		"allBusinesses": {
