@@ -49,7 +49,7 @@ With the above two CRUD complete I will move on to full CRUD for user Carts and 
 
 ## 6. AWS Implementation
 
-* Images for businesses and menu items can be uploaded as files with an approved file extension.
+* Images for businesses and menu items can be uploaded as files and stored through AWS.
 
 ## 7. Maps
 
