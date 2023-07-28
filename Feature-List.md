@@ -39,13 +39,13 @@ With the above two CRUD complete I will move on to full CRUD for user Carts and 
 * Users can submit an order once they are satisfied with the content of their cart.
 * Users can see a history of their past orders.
 
+# Bonus Features
+
 ## 5. Categories
 
 * Business owners can create item categories for organization.
 * Business owners can update and delete their categories.
 * Categories will be visible when viewing a business's page.
-
-# Bonus Features
 
 ## 6. AWS Implementation
 
