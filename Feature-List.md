@@ -51,11 +51,11 @@ With the above two CRUD complete I will move on to full CRUD for user Carts and 
 
 * Images for businesses and menu items can be uploaded as files with an approved file extension.
 
-## 7. Reviews
+## 7. Maps
 
-* Users can upvote or downvote food they ordered in the past. 
-* Users can write, edit, delete reviews for businesses they have ordered from in the past and rate out of 5 stars.
-* Users can add or remove businesses from their favorites. 
+* Validate user and business addresses.
+* Users will only see businesses in their area.
+* Delivery times will be calculated based on distance.
 
 ## 8. Modifiers
 
