@@ -13,8 +13,10 @@
     [cartId]: {
       ...cartData,
       "cartItems": {
-        ...cartItemData, 
-        "item": {...itemData}
+        [cartItemId]: {
+          ...cartItemData,
+          itemId
+        }
       }
     }
   },
