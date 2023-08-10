@@ -198,6 +198,14 @@ Currently same as GET /api/user_businesses/:business_id
 
 ## Categories
 
+#### POST /api/categories/new
+
+#### PUT /api/categories/new
+
+#### PUT /api/categories/new
+
+
+
 ## Items
 
 ## Carts
