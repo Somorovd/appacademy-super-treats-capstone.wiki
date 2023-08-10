@@ -52,22 +52,18 @@ POST /api/validate_email
   req: {
     "email"
   }
-  ```
 
-  ```javascript
   res: {
     "message": "email valid"
   }
   ```
 
 POST /api/validate_phone
-
+  ```javascript
   req: {
     "phone"
   }
-  ```
 
-  ```javascript
   res: {
     "message": "phone valid"
   }
