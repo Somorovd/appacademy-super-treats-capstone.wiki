@@ -5,13 +5,13 @@
 
 ## Authentication
 
-GET /api/auth/logout
+#### GET /api/auth/logout
   ```javascript
   res: {
     "message": "User logged out"
   }
   ```
-POST /api/auth/login
+#### POST /api/auth/login
   ```javascript
   req: {
     "credential",
@@ -26,7 +26,7 @@ POST /api/auth/login
     "phone"
   }
   ```
-POST /api/auth/signup
+#### POST /api/auth/signup
   ```javascript
   req: {
     "email",
@@ -45,7 +45,7 @@ POST /api/auth/signup
   }
   ```
 
-POST /api/auth/validate_email
+#### POST /api/auth/validate_email
 
   ```javascript
   req: {
@@ -57,7 +57,7 @@ POST /api/auth/validate_email
   }
   ```
 
-POST /api/auth/validate_phone
+#### POST /api/auth/validate_phone
   ```javascript
   req: {
     "phone"
@@ -70,7 +70,7 @@ POST /api/auth/validate_phone
 
 ## User Businesses
 
-GET /api/user_businesses/all
+#### GET /api/user_businesses/all
   ```javascript
   res: {
     "businesses": {
@@ -90,7 +90,7 @@ GET /api/user_businesses/all
   }
 ```
 
-GET /api/user_businesses/:business_id
+#### GET /api/user_businesses/:business_id
   ```javascript
   res: {
     "business": {
