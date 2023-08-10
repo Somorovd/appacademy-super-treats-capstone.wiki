@@ -224,8 +224,27 @@ Currently same as GET /api/user_businesses/:business_id
 
 #### POST /api/categories/reorder
 
+```javascript
+  req: {
+    
+  }
+
+  res: {
+    
+  }
+```
 
 #### DELETE /api/categories/:category_id/delete
+
+```javascript
+  req: {
+    
+  }
+
+  res: {
+    
+  }
+```
 
 ## Items
 
