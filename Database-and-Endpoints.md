@@ -141,16 +141,18 @@
   }
 
   res: {
-    "address",
-    "cuisine",
-    "deliveryFee",
-    "id",
-    "image",
-    "name",
-    "priceRange",
-    "rating",
-    "type",
-    "userId"
+    "business": {
+      "address",
+      "cuisine",
+      "deliveryFee",
+      "id",
+      "image",
+      "name",
+      "priceRange",
+      "rating",
+      "type",
+      "userId"
+    }
   }
   ```
 #### PUT /api/user_businesses/:business_id/edit
@@ -166,16 +168,18 @@
   }
 
   res: {
-    "address",
-    "cuisine",
-    "deliveryFee",
-    "id",
-    "image",
-    "name",
-    "priceRange",
-    "rating",
-    "type",
-    "userId"
+    "business": {
+      "address",
+      "cuisine",
+      "deliveryFee",
+      "id",
+      "image",
+      "name",
+      "priceRange",
+      "rating",
+      "type",
+      "userId"
+    }
   }
   ```
 
