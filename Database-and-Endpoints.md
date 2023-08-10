@@ -1,1 +1,29 @@
-![image](https://github.com/Somorovd/appacademy-super-treats-capstone/assets/18534469/21dfdd1e-4ad1-4e8c-8288-5a1a3e78f567)
+# Database Schema
+![image](https://github.com/Somorovd/appacademy-super-treats-capstone/assets/18534469/188862e7-e4b0-4658-9f65-1de55e00e8e2)
+
+# Endpoints
+
+## Authentication
+
+- GET /logout
+  ```javascript
+  res: {
+    "message": "User logged out"
+  }
+  ```
+- POST /login
+  ```javascript
+  req: {
+    "credential",
+    "password"
+  }
+
+  res: {
+    "email",
+    "firstName",
+    "id",
+    "lastName",
+    "phone"
+  }
+  ```
+- POST /signup
