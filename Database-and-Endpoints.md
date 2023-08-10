@@ -200,11 +200,32 @@ Currently same as GET /api/user_businesses/:business_id
 
 #### POST /api/categories/new
 
-#### PUT /api/categories/new
+```javascript
+  req: {
+    
+  }
 
-#### PUT /api/categories/new
+  res: {
+    
+  }
+```
+
+#### PUT /api/categories/:category_id/edit
+
+```javascript
+  req: {
+    
+  }
+
+  res: {
+    
+  }
+```
+
+#### POST /api/categories/reorder
 
 
+#### DELETE /api/categories/:category_id/delete
 
 ## Items
 
