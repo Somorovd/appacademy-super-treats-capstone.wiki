@@ -179,9 +179,25 @@
   }
   ```
 
+#### DELETE /api/user_businesses/:business_id/delete
+```javascript
+  res: {
+    "message": "successfully deleted"
+  }
+```
+
 ## Businesses
-Differs from User Businesses in that User Businesses will return private business information, such as financials and orders, when those features are implemented.
+Differs from User Businesses in that User Businesses will return private business information, such as financials and orders, when those features are implemented. 
+
+Getting User Business data requires authorization.
+
 #### GET /api/businesses/all
 Currently same as GET /api/user_businesses/all
 #### GET /api/businesses/:business_id
 Currently same as GET /api/user_businesses/:business_id
+
+## Categories
+
+## Items
+
+## Carts
