@@ -202,11 +202,18 @@ Currently same as GET /api/user_businesses/:business_id
 
 ```javascript
   req: {
-    
+    "business_id",
+    "name"
   }
 
   res: {
-    
+    "category": {
+      "count",
+      "id",
+      "itemIds": [],
+      "name",
+      "order"
+    }
   }
 ```
 
@@ -214,11 +221,17 @@ Currently same as GET /api/user_businesses/:business_id
 
 ```javascript
   req: {
-    
+    "name"
   }
 
   res: {
-    
+    "category": {
+      "count",
+      "id",
+      "itemIds": [],
+      "name",
+      "order"
+    }
   }
 ```
 
@@ -226,23 +239,30 @@ Currently same as GET /api/user_businesses/:business_id
 
 ```javascript
   req: {
-    
+    "business_id",
+    "categories": {
+      category_id: order
+    }
   }
 
   res: {
-    
+    "categories": {
+      category_id: {
+        "count",
+        "id",
+        "itemIds": [],
+        "name",
+        "order"
+      }
+    }
   }
 ```
 
 #### DELETE /api/categories/:category_id/delete
 
 ```javascript
-  req: {
-    
-  }
-
   res: {
-    
+    "message": "successfully deleted"
   }
 ```
 
