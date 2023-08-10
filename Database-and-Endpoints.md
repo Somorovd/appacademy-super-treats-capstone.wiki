@@ -129,3 +129,59 @@
     }
   }
 ```
+
+#### POST /api/user_businesses/new
+  ```javascript
+  req: {
+    "address",
+    "cuisine",
+    "image",
+    "name",
+    "type"
+  }
+
+  res: {
+    "address",
+    "cuisine",
+    "deliveryFee",
+    "id",
+    "image",
+    "name",
+    "priceRange",
+    "rating",
+    "type",
+    "userId"
+  }
+  ```
+#### PUT /api/user_businesses/:business_id/edit
+  ```javascript
+  req: {
+    "address",
+    "cuisine",
+    "delivery_fee",
+    "image",
+    "price_range",
+    "name",
+    "type"
+  }
+
+  res: {
+    "address",
+    "cuisine",
+    "deliveryFee",
+    "id",
+    "image",
+    "name",
+    "priceRange",
+    "rating",
+    "type",
+    "userId"
+  }
+  ```
+
+## Businesses
+Differs from User Businesses in that User Businesses will return private business information, such as financials and orders, when those features are implemented.
+#### GET /api/businesses/all
+Currently same as GET /api/user_businesses/all
+#### GET /api/businesses/:business_id
+Currently same as GET /api/user_businesses/:business_id
