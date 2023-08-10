@@ -19,6 +19,9 @@ components
 ├── BusinessRouter
 │   ├── BusinessInfoPage
 │   ├── BusinessMenu
+│   ├── Category Management Page
+│   │   ├── CreateCategoryModal
+│   │   └── CategoryTableRow
 │   ├── CreateBusinessPage
 │   │   └── CreateBusinessForm
 │   ├── ItemEditPage
