@@ -5,13 +5,13 @@
 
 ## Authentication
 
-GET /logout
+GET /api/logout
   ```javascript
   res: {
     "message": "User logged out"
   }
   ```
-POST /login
+POST /api/login
   ```javascript
   req: {
     "credential",
@@ -26,7 +26,7 @@ POST /login
     "phone"
   }
   ```
-POST /signup
+POST /api/signup
   ```javascript
   req: {
     "email",
@@ -43,5 +43,32 @@ POST /signup
     "id",
     "last_name",
     "phone"
+  }
+  ```
+
+POST /api/validate_email
+
+  ```javascript
+  req: {
+    "email"
+  }
+  ```
+
+  ```javascript
+  res: {
+    "message": "email valid"
+  }
+  ```
+
+POST /api/validate_phone
+
+  req: {
+    "phone"
+  }
+  ```
+
+  ```javascript
+  res: {
+    "message": "phone valid"
   }
   ```
