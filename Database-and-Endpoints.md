@@ -239,7 +239,7 @@ Currently same as GET /api/user_businesses/:business_id
   }
 ```
 
-#### POST /api/categories/reorder
+#### PUT /api/categories/reorder
 
 ```javascript
   req: {
@@ -271,5 +271,85 @@ Currently same as GET /api/user_businesses/:business_id
 ```
 
 ## Items
+
+#### GET /api/items/:item_id
+
+```javascript
+  res: {
+    "item": {
+      "about",
+      "cartItemId",
+      "categoryId",
+      "createdAt",
+      "id",
+      "image",
+      "name",
+      "price",
+      "updatedAt"
+    }
+  }
+```
+
+#### POST /api/items/new
+
+```javascript
+  req: {
+    "about",
+    "business_id",
+    "category_id"
+    "image",
+    "name",
+    "price",
+  }
+
+  res: {
+    "item": {
+      "about",
+      "cartItemId",
+      "categoryId",
+      "createdAt",
+      "id",
+      "image",
+      "name",
+      "price",
+      "updatedAt"
+    }
+  }
+```
+
+#### PUT /api/items/:item_id/edit
+
+```javascript
+  req: {
+    "about",
+    "business_id",
+    "category_id"
+    "image",
+    "name",
+    "price",
+  }
+
+  res: {
+    "item": {
+      "about",
+      "cartItemId",
+      "categoryId",
+      "createdAt",
+      "id",
+      "image",
+      "name",
+      "price",
+      "updatedAt"
+    }
+  }
+```
+
+#### PUT /api/items/:item_id/delete
+
+```javascript
+  res: {
+    "message": "successfully deleted"
+  }
+```
 
 ## Carts
