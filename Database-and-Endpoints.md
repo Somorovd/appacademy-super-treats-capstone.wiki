@@ -353,3 +353,17 @@ Currently same as GET /api/user_businesses/:business_id
 ```
 
 ## Carts
+
+#### GET /api/carts/current
+
+#### GET /api/carts/:cart_id
+
+#### POST /api/carts/add_item
+
+#### PUT /api/carts/:cart_id/edit
+
+#### PUT /api/carts/:cart_id/items/:item_id/edit
+
+#### DELETE /api/carts/:cart_id/delete
+
+#### DELETE /api/carts/:cart_id/items/:item_id/delete
