@@ -5,13 +5,13 @@
 
 ## Authentication
 
-GET /api/logout
+GET /api/auth/logout
   ```javascript
   res: {
     "message": "User logged out"
   }
   ```
-POST /api/login
+POST /api/auth/login
   ```javascript
   req: {
     "credential",
@@ -26,7 +26,7 @@ POST /api/login
     "phone"
   }
   ```
-POST /api/signup
+POST /api/auth/signup
   ```javascript
   req: {
     "email",
@@ -35,8 +35,7 @@ POST /api/signup
     "password",
     "phone"
   }
-  ```
-  ```javascript
+
   res: {
     "email",
     "first_name",
@@ -46,7 +45,7 @@ POST /api/signup
   }
   ```
 
-POST /api/validate_email
+POST /api/auth/validate_email
 
   ```javascript
   req: {
@@ -58,7 +57,7 @@ POST /api/validate_email
   }
   ```
 
-POST /api/validate_phone
+POST /api/auth/validate_phone
   ```javascript
   req: {
     "phone"
@@ -68,3 +67,65 @@ POST /api/validate_phone
     "message": "phone valid"
   }
   ```
+
+## User Businesses
+
+GET /api/user_businesses/all
+  ```javascript
+  res: {
+    "businesses": {
+      business_id: {
+        "address",
+        "cuisine",
+        "deliveryFee",
+        "id",
+        "image",
+        "name",
+        "priceRange",
+        "rating",
+        "type",
+        "userId"
+      }
+    }
+  }
+```
+
+GET /api/user_businesses/:business_id
+  ```javascript
+  res: {
+    "business": {
+      "address",
+      "categories": {
+        category_id: {
+          "count",
+          "id",
+          "itemIds": [],
+          "name",
+          "order"
+        }
+      }, 
+      "cuisine",
+      "deliveryFee",
+      "id",
+      "items": {
+        item_id: {
+          "about",
+          "cartItemId",
+          "categoryId",
+          "createdAt",
+          "id",
+          "image",
+          "name",
+          "price",
+          "updatedAt"
+        }
+      },
+      "image",
+      "name",
+      "priceRange",
+      "rating",
+      "type",
+      "userId"
+    }
+  }
+```
