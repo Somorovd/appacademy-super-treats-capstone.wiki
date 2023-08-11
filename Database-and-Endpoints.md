@@ -355,15 +355,174 @@ Currently same as GET /api/user_businesses/:business_id
 ## Carts
 
 #### GET /api/carts/current
+  ```javascript
+  res: {
+    "carts": {
+      cartId: {
+        "address",
+        "businessId",
+        "cartItems": {
+           cartItemId: {
+             "cartId",
+             "id",
+             "itemId", 
+             "price",
+             "quantity"
+           }
+        },
+        "count",
+        "id",
+        "price"
+        "userId"
+      },
+    }, 
+    "items": {
+      itemId: {
+        "about",
+        "cartItemId",
+        "categoryId",
+        "createdAt",
+        "id",
+        "image",
+        "name",
+        "price",
+        "updatedAt"
+      }
+    }
+  }
+  ```
 
 #### GET /api/carts/:cart_id
 
+```javascript
+  res: {
+    "cart": {
+      "address",
+      "businessId",
+      "cartItems": {
+        cartItemId: {
+          "cartId",
+          "id",
+          "itemId", 
+          "price",
+          "quantity"
+        }
+      },
+      "count",
+      "id",
+      "price"
+      "userId"
+    }
+  }
+```
+
 #### POST /api/carts/add_item
+
+  ```javascript
+  req: {
+    "cart": {
+      "address",
+      "businessId",
+      "cartItems": {
+        cartItemId: {
+          "cartId",
+          "id",
+          "itemId", 
+          "price",
+          "quantity"
+        }
+      },
+      "count",
+      "id",
+      "price"
+      "userId"
+    },
+  }
+
+  res: {
+    "cart": {
+      "address",
+      "businessId",
+      "cartItems": {
+        cartItemId: {
+          "cartId",
+          "id",
+          "itemId", 
+          "price",
+          "quantity"
+        }
+      },
+      "count",
+      "id",
+      "price"
+      "userId"
+    },
+    "cartItemId"
+  }
+  ```
 
 #### PUT /api/carts/:cart_id/edit
 
+  ```javascript
+  req: {
+    "address"
+  }
+
+  res: {
+    "cart": {
+      "address",
+      "businessId",
+      "cartItems": {
+        cartItemId: {
+          "cartId",
+          "id",
+          "itemId", 
+          "price",
+          "quantity"
+        }
+      },
+      "count",
+      "id",
+      "price"
+      "userId"
+    }
+  }
+  ```
+
 #### PUT /api/carts/:cart_id/items/:item_id/edit
 
+  ```javascript
+  req: {
+    "quantity"
+  }
+
+  res: {
+    "cartItem": {
+      "cartId",
+      "id",
+      "itemId", 
+      "price",
+      "quantity"
+    },
+    "cart": {
+      "businessId",
+      "count",
+      "price"
+    }
+  }
+  ```
+
 #### DELETE /api/carts/:cart_id/delete
+  ```javascript
+  res: {
+    "message": "successfully deleted"
+  }
+  ```
 
 #### DELETE /api/carts/:cart_id/items/:item_id/delete
+
+  ```javascript
+  res: {
+    "message": "successfully deleted"
+  }
+  ```
