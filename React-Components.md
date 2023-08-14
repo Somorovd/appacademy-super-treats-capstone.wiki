@@ -35,7 +35,8 @@ components
 │   ├── CartCard
 │   ├── CartItemCard
 │   ├── CartSidebar
-│   └── SingleCartMenu
+│   ├── SingleCartMenu
+│   └── SubmitOrderModal
 ├── ItemBrowsingPage
 │   ├── CategorySidebar
 │   └── ItemCard
@@ -45,4 +46,5 @@ components
 ├── PageHeader
 └── UserMenu
     ├── LoggedInUserMenu
-    └── LoggedOutUserMenu
+    ├── LoggedOutUserMenu
+    └── PersonalLinksSection
